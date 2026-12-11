@@ -1,0 +1,33 @@
+# Graoully Metz - Bliiida
+
+| Photo 1 | Photo 2 |
+| :---: | :---: |
+| ![First photo](pictures/DSC09919.jpg) | ![Second photo](pictures/DSC09925.jpg) |
+
+Some context about this project.
+
+## Hardware
+
+- List of purchase
+
+![Picture of the control box](pictures/DSC09927.jpg)
+*Graoully control box*
+
+## Wiring
+
+![DRI0041 wiring diagram](parts/DRI0041_wiring.png)
+*Motor driver wiring diagram*
+
+## Software architecture
+
+- Talk about Arduino
+- C++
+- Calculation of linear actuator position
+
+## Credits
+
+Daniel Renquin
+Ismail Boukhssibi__
+Rene Uhring
+Jean-Claude Leconte
+Bliiida
