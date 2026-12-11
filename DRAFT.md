@@ -6,6 +6,10 @@
 
 Some context about this project.
 
+## Purchase Order
+
+![The additional hardware nedded for the project](graoully/order.pdf)
+
 ## Hardware
 
 - List of purchase
