@@ -28,10 +28,13 @@ Some context about this project.
 - C++
 - Calculation of linear actuator position
 
+![Linear actuator](pictures/linear_actuator.jpg)
+*Example linear actuator we used*
+
 ## Credits
 
 Daniel Renquin
-Ismail Boukhssibi__
+Ismail Boukhssibi
 Rene Uhring
 Jean-Claude Leconte
 Bliiida
