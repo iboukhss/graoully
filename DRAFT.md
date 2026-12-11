@@ -8,7 +8,7 @@ Some context about this project.
 
 ## Purchase Order
 
-![The additional hardware nedded for the project](graoully/order.png)
+![The additional hardware nedded for the project](order.png)
 
 ## Hardware
 
