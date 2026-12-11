@@ -1,10 +1,12 @@
 # Graoully Metz - Bliiida
 
-| Photo 1 | Photo 2 |
+| | |
 | :---: | :---: |
-| ![First photo](pictures/DSC09919.jpg) | ![Second photo](pictures/DSC09925.jpg) |
+| ![Graoully mouth open](pictures/DSC09919.jpg) | ![Working at Bliiida](pictures/DSC09925.jpg) |
 
-Some context about this project.
+The [Graoully](https://en.wikipedia.org/wiki/Graoully) is a mythical dragon, emblem of the city of Metz.
+
+Originally built at **Bliiida** by the association **La Machine a Lulu**, this giant mechanical Graoully was designed to be operated manually. The goal of this project was to to automate the animatronic movements while left on stationary display during the christmas market of Metz. The whole thing is powerered by an Arduino Mega and a few other of electronic modules.
 
 ## Purchase Order
 
@@ -33,8 +35,9 @@ Some context about this project.
 
 ## Credits
 
-Daniel Renquin
-Ismail Boukhssibi
-Rene Uhring
-Jean-Claude Leconte
+Daniel Renquin  
+Ismail Boukhssibi  
+Rene Uhring  
+Jean-Claude Leconte  
 Bliiida
+
